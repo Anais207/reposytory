@@ -6,7 +6,7 @@ class StorageModule:
     def save_record(self, collection: str, data_dict: dict) -> bool:
         if collection not in self.data:
             return False
-        self.data[collection].append(data_dict)
+        self.data[collection].append(data_dict) #commit
         return True
 
     def load_record(self, collection: str, query: dict) -> list[dict]:
