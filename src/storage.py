@@ -15,7 +15,7 @@ class StorageModule:
         # Простейший поиск по совпадению всех ключей в query
         results = []
         for item in self.data[collection]:
-            if all(item.get(k) == v for k, v in query.items()):
+            if all(item.get(k) == v for k, v in query.items()): #commit 
                 results.append(item)
         return results
 
