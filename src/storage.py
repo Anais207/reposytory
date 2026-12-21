@@ -17,7 +17,7 @@ class StorageModule:
         for item in self.data[collection]:
             if all(item.get(k) == v for k, v in query.items()): #commit
                 results.append(item)
-        return results #commit
+        return results #commit1
 
 # Тест для модуля
 def test_storage():
