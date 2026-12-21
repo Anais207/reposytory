@@ -15,13 +15,13 @@ class StorageModule:
         # Простейший поиск по совпадению всех ключей в query
         results = []
         for item in self.data[collection]:
-            if all(item.get(k) == v for k, v in query.items()): #commit 
+            if all(item.get(k) == v for k, v in query.items()): #commit
                 results.append(item)
         return results
 
 # Тест для модуля
 def test_storage():
-    storage = StorageModule()
+    storage = StorageModule() #commit
     success = storage.save_record("users", {"id": 1, "name": "Admin"})
     assert success is True
     assert len(storage.load_record("users", {"id": 1})) == 1
