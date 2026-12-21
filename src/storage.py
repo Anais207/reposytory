@@ -21,7 +21,7 @@ class StorageModule:
 
 # Тест для модуля
 def test_storage():
-    storage = StorageModule() #commit
+    storage = StorageModule() #commit2
     success = storage.save_record("users", {"id": 1, "name": "Admin"})
     assert success is True
     assert len(storage.load_record("users", {"id": 1})) == 1
